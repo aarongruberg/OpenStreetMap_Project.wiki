@@ -1,5 +1,3 @@
-# Creating a SQL Database
-
 <p>I created my sql database "mission_district.db" from the command prompt:</p>
 
 ``` 
